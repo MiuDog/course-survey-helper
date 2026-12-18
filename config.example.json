@@ -1,0 +1,9 @@
+{
+  "entry_url": "",
+  "default_radio_index": 0,
+  "default_comment_text": "無",
+  "core_score_min": 4,
+  "core_score_max": 5,
+  "submit_delay_min_sec": 1.5,
+  "submit_delay_max_sec": 3.0
+}

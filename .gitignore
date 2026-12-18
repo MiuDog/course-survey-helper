@@ -1,0 +1,16 @@
+# Python 編譯與虛擬環境
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# 忽略包含個人本機入口網址的設定檔（僅保留 config.example.json 上傳）
+config.json
+
+# 作業系統與編輯器暫存檔
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
